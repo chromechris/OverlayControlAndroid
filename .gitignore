@@ -11,6 +11,8 @@ captures/
 
 # Local SDK paths & machine-specific settings
 local.properties
+.env
+.env.*
 .idea/
 *.iml
 .DS_Store
@@ -20,6 +22,10 @@ Thumbs.db
 *.jks
 *.keystore
 signing.properties
+
+# Python cache (if helper scripts are added)
+__pycache__/
+*.pyc
 
 # Logs & temporary files
 *.log
