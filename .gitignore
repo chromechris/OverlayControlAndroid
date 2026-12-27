@@ -9,6 +9,10 @@ captures/
 *.ap_
 *.dex
 
+# Allow staged direct-download APK in root apk/ folder (under 100 MB)
+!apk/
+!apk/*.apk
+
 # Local SDK paths & machine-specific settings
 local.properties
 .env

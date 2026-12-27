@@ -4,6 +4,15 @@ An Android overlay automation app (`com.overlaycontrol.app`, `minSdk 26`, `compi
 
 > **100% On-Device:** Does not declare the `INTERNET` permission. All screen frame comparisons and tap gestures stay on your device.
 
+## Direct Downloads (Android)
+
+- **Repository APK (also included in Download ZIP):** [apk/OverlayControl-debug.apk](https://github.com/chromechris/OverlayControlAndroid/raw/main/apk/OverlayControl-debug.apk) (`6.79 MB`) — browse in [apk/](https://github.com/chromechris/OverlayControlAndroid/tree/main/apk)
+- **GitHub Release (`v1.0.0`):** https://github.com/chromechris/OverlayControlAndroid/releases/tag/v1.0.0
+  - [app-debug.apk](https://github.com/chromechris/OverlayControlAndroid/releases/download/v1.0.0/app-debug.apk) (`6.79 MB`, direct sideload APK)
+  - [app-release.aab](https://github.com/chromechris/OverlayControlAndroid/releases/download/v1.0.0/app-release.aab) (`2.36 MB`, R8-minified Play Store bundle)
+
+> *Note: This repository is currently **public**, so downloads work directly. If you ever switch it to private, stay signed into your GitHub account in your Android browser to download from the repo file browser or Release page.*
+
 ## Features
 
 - **Pixel Watchers (`+W`)**: Draggable, resizable circular watch zones with a generous right-edge `↔` thumb handle and live `Δ% / Trigger%` readout.
