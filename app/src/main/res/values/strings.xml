@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Overlay Control</string>
+    <string name="accessibility_service_label">Overlay Control Tap Service</string>
+    <string name="accessibility_service_description">Performs tap gestures at screen coordinates that you explicitly place using Overlay Control. Does not read screen text, passwords, or personal data, and never sends data off your device.</string>
+    <string name="accessibility_disclosure_title">Accessibility Service Disclosure</string>
+    <string name="accessibility_disclosure_body">Overlay Control uses Android\'s AccessibilityService API solely to dispatch tap gestures at screen coordinates that you place yourself (for Auto-Click targets and Watch Zone triggers).\n\n• Never reads text fields, passwords, or personal content (window content retrieval is disabled).\n• Never collects, stores, or transmits any data — the app does not even request Internet permission.\n• Only runs when you explicitly tap Start on the floating overlay.\n\nTap \"Continue to Settings\" to enable Overlay Control Tap Service.</string>
+    <string name="privacy_policy_title">Privacy Policy (On-Device Only)</string>
+    <string name="privacy_policy_body">Overlay Control processes everything strictly on your device:\n\n1. No Internet Access: This app does not declare the INTERNET permission and cannot send any data to external servers.\n2. Accessibility Service: Used exclusively to perform user-configured tap gestures via dispatchGesture(). Window content retrieval is disabled.\n3. Screen Capture (MediaProjection): Requested only when you start a Watch Zone. Frames are compared strictly inside your circular radius in memory to detect visual change and are never saved to disk or transmitted.\n4. Overlay Permission: Used solely to render the floating control bar, crosshair pins, and circular watch rings.\n5. Local Profiles: Rules and settings are stored locally in app storage or exported to a JSON file you choose.</string>
+</resources>
